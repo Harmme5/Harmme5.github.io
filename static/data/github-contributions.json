@@ -4,13 +4,13 @@
     "name": "Harmme",
     "createdAt": "2023-05-08T01:17:35Z"
   },
-  "generatedAt": "2026-12-03T19:30:00.030Z",
-  "from": "2025-11-28T19:30:00.030Z",
-  "to": "2026-12-03T19:30:00.030Z",
+  "generatedAt": "2026-12-05T00:55:37.039Z",
+  "from": "2025-11-30T00:55:37.039Z",
+  "to": "2026-12-05T00:55:37.039Z",
   "totalContributions": 109,
   "restrictedContributions": 0,
   "totalIncludingPrivate": 109,
-  "daysOnline": 1305,
+  "daysOnline": 1306,
   "lastContributionDate": "2026-09-01",
   "colors": [
     "#ebedf0",
@@ -2443,6 +2443,18 @@
           "count": 0,
           "color": "#ebedf0",
           "weekday": 4
+        },
+        {
+          "date": "2026-12-04",
+          "count": 0,
+          "color": "#ebedf0",
+          "weekday": 5
+        },
+        {
+          "date": "2026-12-05",
+          "count": 0,
+          "color": "#ebedf0",
+          "weekday": 6
         }
       ]
     }
